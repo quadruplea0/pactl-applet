@@ -1,0 +1,13 @@
+[package]
+name = "cosmic-applet-monochrome-mediacontrol"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pyo3 = { version = "0.30", features = ["auto-initialize"] }
+
+
+[dependencies.libcosmic]
+git = "https://github.com/pop-os/libcosmic.git"
+default-features = false
+features = ["applet"]
